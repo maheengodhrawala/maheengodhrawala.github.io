@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Maheen and Aadil monogram">
+  <style>
+    .background { fill: #f9f0e0; }
+    .frame { fill: none; stroke: #a67d2b; }
+    .monogram { fill: #6a5140; }
+    @media (prefers-color-scheme: dark) {
+      .background { fill: #3b2d22; }
+      .frame { stroke: #c8a75d; }
+      .monogram { fill: #e4c879; }
+    }
+  </style>
+  <circle class="background" cx="24" cy="24" r="23"/>
+  <circle class="frame" cx="24" cy="24" r="20.5" stroke-width="1.2"/>
+  <circle class="frame" cx="24" cy="24" r="17.5" stroke-width=".45" opacity=".65"/>
+  <path class="frame" d="M24 6.5 25.2 8.5 24 10.5 22.8 8.5 24 6.5ZM24 37.5 25.2 39.5 24 41.5 22.8 39.5 24 37.5Z" stroke="none"/>
+  <text class="monogram" x="24" y="28.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" letter-spacing=".15">M&amp;A</text>
+</svg>
